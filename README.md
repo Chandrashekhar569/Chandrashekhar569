@@ -268,7 +268,7 @@ Sales forecasting with feature engineering on seasonality & promotions, evaluate
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1c1606&height=170&section=footer&text=TO%20BE%20CONTINUED...&fontColor=E8C547&fontSize=34&fontAlignY=65&animation=fadeIn&reversal=true" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=150&text=TO%20BE%20CONTINUED...&fontColor=E8C547&fontSize=38&fontAlignY=45&desc=A%20Chandrashekhar%20Chaudhari%20production&descSize=13&descAlignY=75&animation=fadeIn" />
 </p>
 
 <p align="center"><sub>⭐ <i>If the show was worth watching, leave a star on the way out.</i></sub></p>
