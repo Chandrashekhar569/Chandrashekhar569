@@ -1,24 +1,21 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Chandrashekhar%20Chaudhari&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20RAG%20%E2%80%A2%20LLM%20Applications&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+  <img src="assets/hero.svg" width="100%" alt="Chandrashekhar Chaudhari — in an AI Engineer's story" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Chandrashekhar569">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+production+GenAI+applications;Agentic+AI+%E2%80%A2+RAG+%E2%80%A2+Multimodal+Document+Intelligence;Python+%E2%80%A2+Azure+%E2%80%A2+GCP+%E2%80%A2+OCI;8%2B+years+across+software%2C+data+%26+AI" alt="Typing intro" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=20&duration=3500&pause=900&color=E8C547&center=true&vCenter=true&width=760&lines=In+a+world+drowning+in+unstructured+data...;One+engineer+taught+machines+to+read%2C+reason+and+act.;Agentic+AI.+RAG.+LLMs+in+production.;Now+showing+on+GitHub." alt="Trailer" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/chandrashekhar1997/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:chandrashekhar130697@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.hackerrank.com/profile/chandrashekha159"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=chandrashekhar569&label=Profile%20Views&color=36BCF7&style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/chandrashekhar1997/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=E8C547" /></a>
+  <a href="mailto:chandrashekhar130697@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=E8C547" /></a>
+  <a href="https://www.hackerrank.com/profile/chandrashekha159"><img src="https://img.shields.io/badge/HackerRank-000000?style=for-the-badge&logo=hackerrank&logoColor=E8C547" /></a>
+  <img src="https://komarev.com/ghpvc/?username=chandrashekhar569&label=AUDIENCE&color=E8C547&style=for-the-badge" />
 </p>
 
----
+<p align="center"><sub><i>🎟️ Rated <b>AI</b> for Agentic Intelligence · Runtime: 8+ years · Genre: GenAI / Automation / Data</i></sub></p>
 
-## 👨‍💻 About Me
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=ACT%20I%20%E2%80%94%20THE%20ORIGIN&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=Who%20is%20the%20engineer%20behind%20the%20code&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <table>
 <tr>
@@ -55,9 +52,7 @@ class Chandrashekhar:
 </tr>
 </table>
 
----
-
-## 🛠️ Tech Stack
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=ACT%20II%20%E2%80%94%20THE%20ARSENAL&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=The%20tools%20of%20the%20trade&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,postgres,fastapi,flask&perline=8" /><br/>
@@ -123,12 +118,10 @@ class Chandrashekhar:
 </td></tr>
 </table>
 
----
-
-## 💼 Experience
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=ACT%20III%20%E2%80%94%20THE%20JOURNEY&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=From%20servers%20to%20systems%20that%20think%20%C2%B7%202018%20%E2%86%92%20Present&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <details open>
-<summary><b>🤖 AI Engineer — Vinayaka Services</b> &nbsp;·&nbsp; <i>Jul 2025 – Present</i></summary>
+<summary><b>🎬 SCENE 5 · AI Engineer — Vinayaka Services</b> &nbsp;·&nbsp; <i>Jul 2025 – Present</i></summary>
 <br/>
 
 - Build **Generative AI solutions on LLMs (Google Gemini)** for document intelligence — multimodal OCR & NLP pipelines that turn scanned reports and images into **validated, structured JSON**, eliminating manual data entry
@@ -140,7 +133,7 @@ class Chandrashekhar:
 </details>
 
 <details>
-<summary><b>📊 Data Analyst — CDL Fineshine Pvt Ltd</b> &nbsp;·&nbsp; <i>Apr 2025 – Jun 2025</i></summary>
+<summary><b>🎞️ SCENE 4 · Data Analyst — CDL Fineshine Pvt Ltd</b> &nbsp;·&nbsp; <i>Apr 2025 – Jun 2025</i></summary>
 <br/>
 
 - Cleaned and consolidated operational data; built recurring reports and dashboards for management review
@@ -149,7 +142,7 @@ class Chandrashekhar:
 </details>
 
 <details>
-<summary><b>📈 Data Analyst — Vivanta Fashion Pvt Ltd</b> &nbsp;·&nbsp; <i>Dec 2022 – Mar 2025</i></summary>
+<summary><b>🎞️ SCENE 3 · Data Analyst — Vivanta Fashion Pvt Ltd</b> &nbsp;·&nbsp; <i>Dec 2022 – Mar 2025</i></summary>
 <br/>
 
 - Analysed sales, inventory and production data for an apparel business using SQL, Python (Pandas) and Excel
@@ -160,7 +153,7 @@ class Chandrashekhar:
 </details>
 
 <details>
-<summary><b>🐍 Python Developer — Radix HR Solutions Pvt Ltd</b> &nbsp;·&nbsp; <i>Oct 2021 – Jun 2022</i></summary>
+<summary><b>🎞️ SCENE 2 · Python Developer — Radix HR Solutions Pvt Ltd</b> &nbsp;·&nbsp; <i>Oct 2021 – Jun 2022</i></summary>
 <br/>
 
 - Developed Python scripts and small web services to automate HR & recruitment workflows
@@ -170,7 +163,7 @@ class Chandrashekhar:
 </details>
 
 <details>
-<summary><b>🖥️ System Engineer — Maksat Technologies Pvt Ltd</b> &nbsp;·&nbsp; <i>May 2018 – Sep 2021</i></summary>
+<summary><b>🎞️ SCENE 1 · System Engineer — Maksat Technologies Pvt Ltd</b> &nbsp;·&nbsp; <i>May 2018 – Sep 2021</i></summary>
 <br/>
 
 - Installed, configured and maintained Windows/Linux systems, networks and user accounts
@@ -179,15 +172,13 @@ class Chandrashekhar:
 
 </details>
 
----
-
-## 🚀 Key AI Projects
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=ACT%20IV%20%E2%80%94%20FEATURE%20PRESENTATIONS&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=Key%20AI%20projects&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📚 Enterprise RAG Knowledge Assistant
+### 🎬 Enterprise RAG Knowledge Assistant
 Document Q&A over PDFs and policy docs with **hybrid search (BM25 + embeddings)**, cross-encoder reranking and source-cited answers.
 
 - Evaluated with **RAGAS** (faithfulness, context precision)
@@ -199,7 +190,7 @@ Document Q&A over PDFs and policy docs with **hybrid search (BM25 + embeddings)*
 </td>
 <td width="50%" valign="top">
 
-### 🕸️ Multi-Agent Workflow Automation
+### 🎬 Multi-Agent Workflow Automation
 **Supervisor–worker agent system** that reads purchase orders/invoices, validates them against a database and drafts follow-up emails.
 
 - Human-in-the-loop approval, retries & guardrails
@@ -212,7 +203,7 @@ Document Q&A over PDFs and policy docs with **hybrid search (BM25 + embeddings)*
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 Domain LLM Fine-Tuning (LoRA/QLoRA)
+### 🎬 Domain LLM Fine-Tuning (LoRA/QLoRA)
 Fine-tuned an open-source **7–8B model with QLoRA** for structured information extraction.
 
 - Experiments tracked in **MLflow**
@@ -224,7 +215,7 @@ Fine-tuned an open-source **7–8B model with QLoRA** for structured information
 </td>
 <td width="50%" valign="top">
 
-### 📈 Demand Forecasting with MLOps Pipeline
+### 🎬 Demand Forecasting with MLOps Pipeline
 Sales forecasting with feature engineering on seasonality & promotions, evaluated with **MAPE / RMSE** on a time-based holdout vs. a seasonal-naive baseline.
 
 - Automated training, model registry & **CI/CD deployment**
@@ -236,7 +227,8 @@ Sales forecasting with feature engineering on seasonality & promotions, evaluate
 </tr>
 </table>
 
-### 🔗 More on GitHub
+
+<h3 align="center">🎞️ Also Streaming on GitHub</h3>
 
 | Repository | What it is |
 |---|---|
@@ -249,9 +241,7 @@ Sales forecasting with feature engineering on seasonality & promotions, evaluate
 | [Gemma_Finetuning](https://github.com/Chandrashekhar569/Gemma_Finetuning) | Fine-tuning Google's Gemma model |
 | [woman-apparel-sales-dashboard](https://github.com/Chandrashekhar569/woman-apparel-sales-dashboard) | Interactive Power BI sales dashboard |
 
----
-
-## 🏆 Certifications
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=ACT%20V%20%E2%80%94%20THE%20ACCOLADES&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=Certifications%20%26%20education&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-Azure%20AI%20Apps%20%26%20Agents%20Developer%20Associate%20(2026)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" /><br/>
@@ -261,41 +251,33 @@ Sales forecasting with feature engineering on seasonality & promotions, evaluate
   <img src="https://img.shields.io/badge/Coursera-Generative%20AI%20with%20Large%20Language%20Models-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
 </p>
 
-## 🎓 Education
+<p align="center"><b>🎓 Bachelor of Science (B.Sc.) in Physics</b> — D.K. College, Dumraon (Bihar) · 2018</p>
+
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=BEHIND%20THE%20SCENES&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=GitHub%20activity&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <p align="center">
-  <b>Bachelor of Science (B.Sc.) in Physics</b> — D.K. College, Dumraon (Bihar) · 2018
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chandrashekhar569&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandrashekhar569&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chandrashekhar569&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0b07&title_color=E8C547&icon_color=E8C547&text_color=d8cfb4" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandrashekhar569&layout=compact&langs_count=8&hide_border=true&bg_color=0d0b07&title_color=E8C547&text_color=d8cfb4" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=chandrashekhar569&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=chandrashekhar569&hide_border=true&background=0D0B07&ring=E8C547&fire=E8C547&currStreakNum=FFF4C9&sideNums=FFF4C9&currStreakLabel=E8C547&sideLabels=D8CFB4&dates=8F8466&stroke=3A3220" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chandrashekhar569&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chandrashekhar569&bg_color=0d0b07&color=d8cfb4&line=E8C547&point=FFF4C9&area=true&area_color=E8C547&hide_border=true&title_color=E8C547" />
 </p>
 
----
-
-## 🤝 Let's Connect
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=THE%20SEQUEL%20%E2%80%94%20STARRING%20YOU%3F&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=Open%20to%20AI%20Engineer%20roles%20%26%20collaborations&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <p align="center">
-  Open to <b>AI Engineer</b> opportunities and conversations about <b>Agentic AI, RAG, LLMOps</b> and <b>document intelligence</b>.<br/><br/>
-  <a href="https://www.linkedin.com/in/chandrashekhar1997/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:chandrashekhar130697@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  Conversations about <b>Agentic AI, RAG, LLMOps</b> and <b>document intelligence</b> are always welcome.<br/><br/>
+  <a href="https://www.linkedin.com/in/chandrashekhar1997/"><img src="https://img.shields.io/badge/Cast%20me%20on%20LinkedIn-E8C547?style=for-the-badge&logo=linkedin&logoColor=black" /></a>
+  <a href="mailto:chandrashekhar130697@gmail.com"><img src="https://img.shields.io/badge/Send%20the%20script-E8C547?style=for-the-badge&logo=gmail&logoColor=black" /></a>
 </p>
-
-<p align="center"><i>⭐ If you find my repositories useful, a star means a lot!</i></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1c1606,100:000000&height=170&section=footer&text=TO%20BE%20CONTINUED...&fontColor=E8C547&fontSize=34&fontAlignY=68&animation=twinkling" />
 </p>
+
+<p align="center"><sub>⭐ <i>If the show was worth watching, leave a star on the way out.</i></sub></p>
