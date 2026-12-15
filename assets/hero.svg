@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <radialGradient id="spot" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#2a2312"/>
+      <stop offset="45%" stop-color="#110f0a"/>
+      <stop offset="100%" stop-color="#000"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8a6d1f"/>
+      <stop offset="35%" stop-color="#f5d77a"/>
+      <stop offset="50%" stop-color="#fff4c9"/>
+      <stop offset="65%" stop-color="#f5d77a"/>
+      <stop offset="100%" stop-color="#8a6d1f"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/>
+    </filter>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.85"/>
+    </radialGradient>
+    <clipPath id="screen"><rect x="0" y="42" width="1200" height="336"/></clipPath>
+    <style>
+      .fade1 { opacity:0; animation: fadeIn 1.6s ease-out 0.3s forwards; }
+      .fade2 { opacity:0; animation: fadeIn 1.6s ease-out 1.4s forwards; }
+      .fade3 { opacity:0; animation: fadeIn 1.4s ease-out 2.4s forwards; }
+      .fade4 { opacity:0; animation: fadeIn 1.4s ease-out 3.2s forwards; }
+      .title { opacity:0; letter-spacing: 30px; animation: titleIn 2.6s cubic-bezier(.2,.7,.2,1) 1.0s forwards; }
+      .line  { transform-origin: 600px 0; transform: scaleX(0); animation: grow 1.8s ease-out 2.0s forwards; }
+      .sweep { animation: sweep 6s ease-in-out 3.6s infinite; }
+      .flicker { animation: flicker 4s steps(1) infinite; }
+      .dust circle { animation: drift 9s linear infinite; }
+      .dust circle:nth-child(2n) { animation-duration: 13s; animation-delay: -4s; }
+      .dust circle:nth-child(3n) { animation-duration: 11s; animation-delay: -7s; }
+      .beam { animation: beam 5s ease-in-out infinite alternate; transform-origin: 600px -40px; }
+      @keyframes fadeIn { to { opacity:1; } }
+      @keyframes titleIn { 0% { opacity:0; letter-spacing:30px; } 100% { opacity:1; letter-spacing:6px; } }
+      @keyframes grow { to { transform: scaleX(1); } }
+      @keyframes sweep { 0% { transform: translateX(-500px); } 60%,100% { transform: translateX(1400px); } }
+      @keyframes flicker { 0%,100% { opacity:1; } 47% { opacity:.86; } 48% { opacity:1; } 82% { opacity:.92; } 83% { opacity:1; } }
+      @keyframes drift { 0% { transform: translate(0,0); opacity:0; } 15% { opacity:.8; } 85% { opacity:.6; } 100% { transform: translate(60px,-120px); opacity:0; } }
+      @keyframes beam { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+    </style>
+  </defs>
+
+  <!-- Screen -->
+  <rect width="1200" height="420" fill="#000"/>
+  <g clip-path="url(#screen)" class="flicker">
+    <rect x="0" y="42" width="1200" height="336" fill="url(#spot)"/>
+    <!-- projector beam -->
+    <polygon class="beam" points="560,-40 640,-40 900,420 300,420" fill="#f5d77a" opacity="0.045"/>
+    <!-- dust particles -->
+    <g class="dust" fill="#f5d77a">
+      <circle cx="180" cy="330" r="1.4"/><circle cx="260" cy="290" r="1"/><circle cx="340" cy="350" r="1.6"/>
+      <circle cx="420" cy="310" r="1"/><circle cx="500" cy="360" r="1.2"/><circle cx="590" cy="320" r="1.5"/>
+      <circle cx="660" cy="355" r="1"/><circle cx="740" cy="300" r="1.3"/><circle cx="820" cy="345" r="1"/>
+      <circle cx="900" cy="315" r="1.6"/><circle cx="980" cy="350" r="1.1"/><circle cx="1060" cy="300" r="1.4"/>
+      <circle cx="130" cy="250" r="1"/><circle cx="1110" cy="260" r="1.2"/><circle cx="700" cy="250" r="0.9"/>
+      <circle cx="450" cy="240" r="0.9"/>
+    </g>
+
+    <!-- presents -->
+    <text class="fade1" x="600" y="118" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="9" fill="#b9a46a">A SURAT, INDIA PRODUCTION</text>
+
+    <!-- title -->
+    <text class="title" x="600" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" fill="url(#gold)" filter="url(#glow)">CHANDRASHEKHAR</text>
+    <text class="title" x="600" y="262" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="url(#gold)" filter="url(#glow)" style="animation-delay:1.5s">CHAUDHARI</text>
+
+    <!-- rule -->
+    <g class="line">
+      <rect x="390" y="286" width="420" height="1.5" fill="url(#gold)"/>
+      <rect x="595" y="282" width="10" height="10" fill="#f5d77a" transform="rotate(45 600 287)"/>
+    </g>
+
+    <!-- tagline -->
+    <text class="fade3" x="600" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9dcb0">in an AI Engineer’s story</text>
+    <text class="fade4" x="600" y="355" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="5" fill="#8f8466">AGENTIC AI  ·  RAG  ·  LLM APPLICATIONS  ·  8+ YEARS IN THE MAKING</text>
+
+    <!-- light sweep -->
+    <rect class="sweep" x="0" y="42" width="260" height="336" fill="url(#sweep)" transform="skewX(-20)"/>
+    <!-- grain -->
+    <rect x="0" y="42" width="1200" height="336" filter="url(#grain)"/>
+  </g>
+
+  <!-- vignette edges -->
+  <rect x="0" y="42" width="1200" height="336" fill="url(#vig)"/>
+
+  <!-- letterbox bars -->
+  <rect x="0" y="0" width="1200" height="42" fill="#000"/>
+  <rect x="0" y="378" width="1200" height="42" fill="#000"/>
+  <text class="fade2" x="40" y="27" font-family="'Courier New', monospace" font-size="12" letter-spacing="3" fill="#5c5442">REEL 01 · 2018 — PRESENT</text>
+  <text class="fade2" x="1160" y="27" text-anchor="end" font-family="'Courier New', monospace" font-size="12" letter-spacing="3" fill="#5c5442">● NOW SHOWING</text>
+  <text class="fade4" x="600" y="405" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" letter-spacing="4" fill="#5c5442">AZURE · GOOGLE CLOUD · ORACLE CLOUD CERTIFIED</text>
+</svg>
