@@ -241,7 +241,7 @@ Sales forecasting with feature engineering on seasonality & promotions, evaluate
 | [Gemma_Finetuning](https://github.com/Chandrashekhar569/Gemma_Finetuning) | Fine-tuning Google's Gemma model |
 | [woman-apparel-sales-dashboard](https://github.com/Chandrashekhar569/woman-apparel-sales-dashboard) | Interactive Power BI sales dashboard |
 
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=ACT%20V%20%E2%80%94%20THE%20ACCOLADES&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=Certifications%20%26%20education&descSize=14&descAlignY=72&animation=fadeIn" /></p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=ACT%20V%20%E2%80%94%20THE%20ACCOLADES&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=Certifications%20and%20education&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-Azure%20AI%20Apps%20%26%20Agents%20Developer%20Associate%20(2026)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" /><br/>
@@ -253,22 +253,13 @@ Sales forecasting with feature engineering on seasonality & promotions, evaluate
 
 <p align="center"><b>🎓 Bachelor of Science (B.Sc.) in Physics</b> — D.K. College, Dumraon (Bihar) · 2018</p>
 
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=BEHIND%20THE%20SCENES&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=GitHub%20activity&descSize=14&descAlignY=72&animation=fadeIn" /></p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chandrashekhar569&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0b07&title_color=E8C547&icon_color=E8C547&text_color=d8cfb4" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandrashekhar569&layout=compact&langs_count=8&hide_border=true&bg_color=0d0b07&title_color=E8C547&text_color=d8cfb4" />
-</p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=BEHIND%20THE%20SCENES&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=The%20contribution%20reel&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=chandrashekhar569&hide_border=true&background=0D0B07&ring=E8C547&fire=E8C547&currStreakNum=FFF4C9&sideNums=FFF4C9&currStreakLabel=E8C547&sideLabels=D8CFB4&dates=8F8466&stroke=3A3220" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chandrashekhar569&bg_color=0d0b07&color=d8cfb4&line=E8C547&point=FFF4C9&area=true&area_color=E8C547&hide_border=true&title_color=E8C547" />
-</p>
-
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=THE%20SEQUEL%20%E2%80%94%20STARRING%20YOU%3F&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=Open%20to%20AI%20Engineer%20roles%20%26%20collaborations&descSize=14&descAlignY=72&animation=fadeIn" /></p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1c1606,100:000000&height=110&text=THE%20SEQUEL%20%E2%80%94%20STARRING%20YOU&fontColor=E8C547&fontSize=30&fontAlignY=42&desc=Open%20to%20AI%20Engineer%20roles%20and%20collaborations&descSize=14&descAlignY=72&animation=fadeIn" /></p>
 
 <p align="center">
   Conversations about <b>Agentic AI, RAG, LLMOps</b> and <b>document intelligence</b> are always welcome.<br/><br/>
@@ -277,7 +268,7 @@ Sales forecasting with feature engineering on seasonality & promotions, evaluate
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1c1606,100:000000&height=170&section=footer&text=TO%20BE%20CONTINUED...&fontColor=E8C547&fontSize=34&fontAlignY=68&animation=twinkling" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1c1606&height=170&section=footer&text=TO%20BE%20CONTINUED...&fontColor=E8C547&fontSize=34&fontAlignY=65&animation=fadeIn&reversal=true" />
 </p>
 
 <p align="center"><sub>⭐ <i>If the show was worth watching, leave a star on the way out.</i></sub></p>
