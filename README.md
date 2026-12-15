@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Chandrashekhar%20Chaudhari&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Data%20Analyst%20%E2%80%A2%20GenAI%20Builder&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Chandrashekhar%20Chaudhari&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20RAG%20%E2%80%A2%20LLM%20Applications&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Chandrashekhar569">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Building+AI-powered+tools+for+real+businesses;LLMs+%E2%80%A2+RAG+%E2%80%A2+AI+Agents+%E2%80%A2+Automation;Turning+data+into+decisions+%F0%9F%93%8A;Open+to+AI+Engineer+opportunities+%F0%9F%9A%80" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+production+GenAI+applications;Agentic+AI+%E2%80%A2+RAG+%E2%80%A2+Multimodal+Document+Intelligence;Python+%E2%80%A2+Azure+%E2%80%A2+GCP+%E2%80%A2+OCI;8%2B+years+across+software%2C+data+%26+AI" alt="Typing intro" />
   </a>
 </p>
 
@@ -22,28 +22,33 @@
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="58%" valign="top">
 
-I'm an **AI Engineer** and **Data Analyst** with **3+ years of experience** turning messy, real-world data into intelligent systems that people actually use every day.
+**AI Engineer** with **8+ years** across software, data and AI — now building **production Generative AI applications** with LLMs, agentic workflows and retrieval-augmented generation (RAG).
 
-- 🏢 **AI Engineer @ Vinayaka Services** — building internal AI & web tools for a textile manufacturer
-- 🤖 Working with **Generative AI, LLMs, RAG** and **AI agents** (Gemini, OpenAI, LangChain)
-- ⚙️ Automating operations: order tracking, inventory, production planning & reporting
-- 📊 Strong roots in **analytics, forecasting & BI dashboards**
-- 🎯 **Open to AI Engineer roles**
+I deliver **multimodal document-intelligence pipelines** and **AI-powered automation** end to end: requirements, architecture, prompt & evaluation design, deployment and support.
+
+- 🏢 **AI Engineer @ Vinayaka Services** (Jul 2025 – Present)
+- 🤖 Agentic AI · RAG · LLM apps · Multimodal AI
+- ☁️ Certified on **Azure**, **Oracle Cloud** and **Google Cloud** GenAI
 - 📍 Surat, Gujarat, India
+- 🗣️ English · Hindi · Gujarati
 
 </td>
-<td width="40%" valign="top" align="center">
+<td width="42%" valign="top">
 
 ```python
 class Chandrashekhar:
-    role   = "AI Engineer"
-    focus  = ["GenAI", "RAG", "Agents",
-              "Automation", "Analytics"]
-    stack  = ["Python", "SQL", "LangChain",
-              "Gemini", "Azure", "OCI"]
-    status = "Building & learning 🚀"
+    role = "AI Engineer"
+    experience = "8+ years"
+    focus = [
+        "Agentic AI", "RAG",
+        "LLM Apps", "Document AI",
+    ]
+    llms = ["Gemini", "Azure OpenAI",
+            "OpenAI", "Claude"]
+    cloud = ["Azure", "GCP", "OCI"]
+    location = "Surat, India"
 ```
 
 </td>
@@ -55,138 +60,211 @@ class Chandrashekhar:
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,r,js,html,css&perline=7" /><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,flask,fastapi,docker,git,github&perline=7" /><br/>
-  <img src="https://skillicons.dev/icons?i=azure,aws,gcp,vercel,linux,vscode&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,postgres,fastapi,flask&perline=8" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,docker,githubactions,git,github,linux,vscode&perline=8" /><br/>
+  <img src="https://skillicons.dev/icons?i=azure,gcp&perline=2" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white" />
-</p>
+<table align="center">
+<tr><td><b>🤖 GenAI & LLMs</b></td><td>
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Multimodal%20AI-6A5ACD?style=flat-square" />
+</td></tr>
+<tr><td><b>🧩 AI Frameworks</b></td><td>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/PEFT%20LoRA%2FQLoRA-FF9D00?style=flat-square" />
+<img src="https://img.shields.io/badge/RAGAS-4B8BBE?style=flat-square" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square" />
+</td></tr>
+<tr><td><b>🔎 Vector DBs</b></td><td>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" />
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Hybrid%20Search%20%2B%20Reranking-555555?style=flat-square" />
+</td></tr>
+<tr><td><b>☁️ Cloud & LLMOps</b></td><td>
+<img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Oracle%20OCI-F80000?style=flat-square&logo=oracle&logoColor=white" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
+<img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+</td></tr>
+<tr><td><b>🔌 Backend & Automation</b></td><td>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/REST%20APIs-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20Workspace%20APIs-34A853?style=flat-square&logo=google&logoColor=white" />
+</td></tr>
+<tr><td><b>📊 Data & Analytics</b></td><td>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
+</td></tr>
+<tr><td><b>🛡️ Responsible AI</b></td><td>
+<img src="https://img.shields.io/badge/LLM--as--Judge%20Eval-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/Guardrails-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/PII%20Handling-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/Human--in--the--Loop-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/Cost%20%26%20Latency%20Optimisation-555555?style=flat-square" />
+</td></tr>
+</table>
 
 ---
 
 ## 💼 Experience
 
 <details open>
-<summary><b>🤖 AI Engineer — Vinayaka Services</b> &nbsp;·&nbsp; <i>Jul 2025 – Present</i> &nbsp;·&nbsp; Client: Ginza Industries Ltd. (EMB division)</summary>
+<summary><b>🤖 AI Engineer — Vinayaka Services</b> &nbsp;·&nbsp; <i>Jul 2025 – Present</i></summary>
 <br/>
 
-- Build and manage internal web tools for fabric/textile operations — **sales coordination, inventory and production tracking**
-- Ship AI-powered apps such as a **Gemini-based fabric checking report extractor**
-- Automate order processing, stock checks and reporting workflows end to end
+- Build **Generative AI solutions on LLMs (Google Gemini)** for document intelligence — multimodal OCR & NLP pipelines that turn scanned reports and images into **validated, structured JSON**, eliminating manual data entry
+- Design **prompt-engineering & structured-output strategies** (schema validation, error handling, retries) that improve LLM extraction accuracy and reliability in production
+- Build **workflow automation tools** in Python, JavaScript and Google Apps Script that pull live data via REST APIs, with role-based logins, dashboards and automated notifications
+- Implement automated **data reconciliation, anomaly alerts** and rule-based planning logic across multi-source data pipelines
+- Own **end-to-end delivery** of AI products: requirements, architecture, development, deployment, monitoring and user support
 
 </details>
 
 <details>
-<summary><b>📊 Data Analyst — K GIRDHARLAL</b> &nbsp;·&nbsp; <i>Apr 2024 – Aug 2024</i></summary>
+<summary><b>📊 Data Analyst — CDL Fineshine Pvt Ltd</b> &nbsp;·&nbsp; <i>Apr 2025 – Jun 2025</i></summary>
 <br/>
 
-- Engineered an **ML classification model** → **25%** better diamond color prediction accuracy
-- Automated reporting systems → **50%** less report generation time
-- Delivered actionable insights → **15%** gain in operational efficiency
+- Cleaned and consolidated operational data; built recurring reports and dashboards for management review
+- Automated repetitive Excel reporting with Python scripts, cutting manual preparation time
 
 </details>
 
 <details>
-<summary><b>📈 Data Analyst — AHIKA</b> &nbsp;·&nbsp; <i>Dec 2022 – Mar 2024</i></summary>
+<summary><b>📈 Data Analyst — Vivanta Fashion Pvt Ltd</b> &nbsp;·&nbsp; <i>Dec 2022 – Mar 2025</i></summary>
 <br/>
 
-- Built an **ARIMA forecasting model** → **20%** better sales prediction accuracy
-- Developed a **Power BI dashboard** → **15%** increase in forecasting accuracy
-- Enhanced customer segmentation → **25%** better sales strategy alignment
+- Analysed sales, inventory and production data for an apparel business using SQL, Python (Pandas) and Excel
+- Built dashboards tracking stock levels, order status and sales trends to support purchase and production decisions
+- Automated data collection and report generation, reducing turnaround for weekly and monthly MIS reports
+- Ran data-quality checks and reconciliations across sales and inventory records
 
 </details>
 
 <details>
-<summary><b>🗂️ MIS Executive — FLIPKART</b> &nbsp;·&nbsp; <i>Sep 2021 – Oct 2022</i></summary>
+<summary><b>🐍 Python Developer — Radix HR Solutions Pvt Ltd</b> &nbsp;·&nbsp; <i>Oct 2021 – Jun 2022</i></summary>
 <br/>
 
-- Deployed a new MIS system → **15%** lower operational costs
-- Streamlined processes → **18%** better data accuracy
-- Optimized operations → **12%** better process efficiency
+- Developed Python scripts and small web services to automate HR & recruitment workflows
+- Integrated third-party REST APIs and built data parsers for resumes and candidate records
+- Wrote maintainable, documented code with Git version control
+
+</details>
+
+<details>
+<summary><b>🖥️ System Engineer — Maksat Technologies Pvt Ltd</b> &nbsp;·&nbsp; <i>May 2018 – Sep 2021</i></summary>
+<br/>
+
+- Installed, configured and maintained Windows/Linux systems, networks and user accounts
+- Wrote scripts to automate routine system administration and monitoring tasks
+- Troubleshot hardware, software and network issues to keep systems available for business users
 
 </details>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Key AI Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 [SQL Chat Bot](https://github.com/Chandrashekhar569/SQL-Chat-Boat)
-Natural language → SQL query converter powered by LLMs.
+### 📚 Enterprise RAG Knowledge Assistant
+Document Q&A over PDFs and policy docs with **hybrid search (BM25 + embeddings)**, cross-encoder reranking and source-cited answers.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+- Evaluated with **RAGAS** (faithfulness, context precision)
+- **30% fewer hallucinations** via chunking & prompt tuning
+- Containerised FastAPI service with streaming, caching & token-cost logging
 
-⚡ **50%** faster query execution
+`Python` `LangChain` `Qdrant` `FastAPI` `Docker` `GCP Cloud Run`
 
 </td>
 <td width="50%" valign="top">
 
-### 📄 [PDF RAG App](https://github.com/Chandrashekhar569/PDF_Rag_App)
-Retrieval-Augmented Generation for chatting with PDFs.
+### 🕸️ Multi-Agent Workflow Automation
+**Supervisor–worker agent system** that reads purchase orders/invoices, validates them against a database and drafts follow-up emails.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/-ChromaDB-FF6B6B?style=flat-square)
+- Human-in-the-loop approval, retries & guardrails
+- Full tracing with **LangSmith** for debugging and cost control
 
-⚡ **70%** less search time · **35%** better accuracy
+`LangGraph` `OpenAI / Gemini function calling` `MCP` `LangSmith`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎬 [Netflix Clustering & Recommendations](https://github.com/Chandrashekhar569/Netflix-Movies-and-tv-shows-Clustering)
-Content-based recommender built on clustering.
+### 🎯 Domain LLM Fine-Tuning (LoRA/QLoRA)
+Fine-tuned an open-source **7–8B model with QLoRA** for structured information extraction.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+- Experiments tracked in **MLflow**
+- Benchmarked vs. base model and a GPT-class API on accuracy, latency & cost
+- Served with **vLLM** behind a REST endpoint
 
-⚡ **30%** better recommendation accuracy
+`Hugging Face` `PEFT` `PyTorch` `vLLM` `MLflow`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [Student Performance Prediction](https://github.com/Chandrashekhar569/student-performance-prediction)
-End-to-end ML app predicting student performance.
+### 📈 Demand Forecasting with MLOps Pipeline
+Sales forecasting with feature engineering on seasonality & promotions, evaluated with **MAPE / RMSE** on a time-based holdout vs. a seasonal-naive baseline.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+- Automated training, model registry & **CI/CD deployment**
+- Data-drift monitoring
 
-⚡ **85%** prediction accuracy
+`scikit-learn` `XGBoost` `MLflow` `Docker` `GitHub Actions`
 
 </td>
 </tr>
 </table>
+
+### 🔗 More on GitHub
+
+| Repository | What it is |
+|---|---|
+| [Multi-Source-Chatbot](https://github.com/Chandrashekhar569/Multi-Source-Chatbot) | Chatbot that ingests multiple sources and answers with references |
+| [deepagent](https://github.com/Chandrashekhar569/deepagent) | Agentic AI experiments in Python |
+| [Agentic_AI_for_Blog_Generation](https://github.com/Chandrashekhar569/Agentic_AI_for_Blog_Generation) | Agentic workflow for automated blog generation |
+| [AutoPost-Hub](https://github.com/Chandrashekhar569/AutoPost-Hub) | Generates content & banners with OpenAI and posts to LinkedIn |
+| [PDF_Rag_App](https://github.com/Chandrashekhar569/PDF_Rag_App) | PDF question answering with LangChain, FAISS & ChatGroq |
+| [SQL-Chat-Boat](https://github.com/Chandrashekhar569/SQL-Chat-Boat) | Natural-language querying of SQLite/MySQL databases |
+| [Gemma_Finetuning](https://github.com/Chandrashekhar569/Gemma_Finetuning) | Fine-tuning Google's Gemma model |
+| [woman-apparel-sales-dashboard](https://github.com/Chandrashekhar569/woman-apparel-sales-dashboard) | Interactive Power BI sales dashboard |
 
 ---
 
 ## 🏆 Certifications
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Azure%20AI%20Apps%20%26%20Agents%20Developer%20Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" /><br/>
-  <img src="https://img.shields.io/badge/OCI%202025%20Generative%20AI%20Professional-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/OCI%202025%20AI%20Foundations%20Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white" /><br/>
-  <img src="https://img.shields.io/badge/Google%20Cloud%20Generative%20AI%20Leader-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" /><br/>
-  <img src="https://img.shields.io/badge/HackerRank-Python%20Gold-FFD700?style=for-the-badge&logo=hackerrank&logoColor=black" />
-  <img src="https://img.shields.io/badge/HackerRank-SQL%20Gold-FFD700?style=for-the-badge&logo=hackerrank&logoColor=black" />
+  <img src="https://img.shields.io/badge/Microsoft-Azure%20AI%20Apps%20%26%20Agents%20Developer%20Associate%20(2026)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" /><br/>
+  <img src="https://img.shields.io/badge/Oracle-OCI%202025%20Generative%20AI%20Professional-F80000?style=for-the-badge&logo=oracle&logoColor=white" /><br/>
+  <img src="https://img.shields.io/badge/Google%20Cloud-Generative%20AI%20Leader-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" /><br/>
+  <img src="https://img.shields.io/badge/Oracle-OCI%202025%20AI%20Foundations%20Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white" /><br/>
+  <img src="https://img.shields.io/badge/Coursera-Generative%20AI%20with%20Large%20Language%20Models-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
+</p>
+
+## 🎓 Education
+
+<p align="center">
+  <b>Bachelor of Science (B.Sc.) in Physics</b> — D.K. College, Dumraon (Bihar) · 2018
 </p>
 
 ---
@@ -211,7 +289,7 @@ End-to-end ML app predicting student performance.
 ## 🤝 Let's Connect
 
 <p align="center">
-  I'm always up for conversations about <b>GenAI, AI agents, automation</b> and <b>data</b> — or a good AI Engineer opportunity.<br/><br/>
+  Open to <b>AI Engineer</b> opportunities and conversations about <b>Agentic AI, RAG, LLMOps</b> and <b>document intelligence</b>.<br/><br/>
   <a href="https://www.linkedin.com/in/chandrashekhar1997/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:chandrashekhar130697@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
